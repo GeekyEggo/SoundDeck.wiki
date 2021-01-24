@@ -1,5 +1,3 @@
-# Actions
-
 Find out more about the actions, what they do, and the options available.
 
 - [Clip Audio](https://github.com/GeekyEggo/SoundDeck/wiki/Clip-Audio)
