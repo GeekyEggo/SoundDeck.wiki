@@ -1,4 +1,4 @@
-## <img src="https://raw.githubusercontent.com/GeekyEggo/SoundDeck/master/assets/play.svg#gh-light-mode-only" width="18" alt="Play Audio Action" /><img src="https://raw.githubusercontent.com/GeekyEggo/SoundDeck/master/assets/dark-mode/play.svg#gh-dark-mode-only" width="18" alt="Play Audio Action" /> Play Audio
+## <img src="https://raw.githubusercontent.com/GeekyEggo/SoundDeck/master/assets/play.svg" width="18" alt="Play Audio Action" /> Play Audio
 
 Like the default _play audio_ action, but with more options and hype! The Play Audio action lets you play a list of audio files in the order you want, on the audio device you want. The action also lets you control how clips are played, via the **Action** option.
 
