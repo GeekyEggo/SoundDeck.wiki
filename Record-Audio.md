@@ -1,4 +1,4 @@
-## <img src="https://raw.githubusercontent.com/GeekyEggo/SoundDeck/master/assets/record.svg" width="20" alt="Record Audio Action" /> Record Audio
+## <img src="https://raw.githubusercontent.com/GeekyEggo/SoundDeck/master/assets/record.svg#gh-light-mode-only" width="20" alt="Record Audio Action" /><img src="https://raw.githubusercontent.com/GeekyEggo/SoundDeck/master/assets/dark-mode/record.svg#gh-dark-mode-only" width="20" alt="Record Audio Action" /> Record Audio
 
 The Record Audio action lets you record an audio device for any duration of time. Press once to start recording, press again to stop recording, easy! After recording, audio clips are saved to the **Output Path** as an MP3/WAV file.
 

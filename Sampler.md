@@ -1,4 +1,4 @@
-## <img src="https://raw.githubusercontent.com/GeekyEggo/SoundDeck/master/assets/sampler.svg" width="20" alt="Sampler Action" /> Sampler
+## <img src="https://raw.githubusercontent.com/GeekyEggo/SoundDeck/master/assets/sampler.svg#gh-light-mode-only" width="20" alt="Sampler Action" /><img src="https://raw.githubusercontent.com/GeekyEggo/SoundDeck/master/assets/dark-mode/sampler.svg#gh-dark-mode-only" width="20" alt="Sampler Action" /> Sampler
 
 The Sample action lets you quickly record a sample, and then play it back. Press-and-hold to start recording, and upon release the sample is saved. Pressing the button after again plays back the sample. Similar to the Play Audio action, there are multiple playback actions available.
 

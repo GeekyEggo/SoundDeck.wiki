@@ -1,4 +1,4 @@
-## <img src="https://raw.githubusercontent.com/GeekyEggo/SoundDeck/master/assets/clip.svg" width="20" alt="Clip Audio Action" /> Clip Audio
+## <img src="https://raw.githubusercontent.com/GeekyEggo/SoundDeck/master/assets/clip.svg#gh-light-mode-only" width="20" alt="Clip Audio Action" /><img src="https://raw.githubusercontent.com/GeekyEggo/SoundDeck/master/assets/dark-mode/clip.svg#gh-dark-mode-only" width="20" alt="Clip Audio Action" /> Clip Audio
 
 Think Twitch clips, but audio only, simple! The Clip Audio action lets you record the last _x_ seconds of audio for any of your computer's audio devices. After activating the action, the audio is clipped, and saved to the **Output Path** as an MP3/WAV file. Tip: this works great for recording silly moments in party chat!
 
